@@ -1,0 +1,1 @@
+# Husky-precommit-linter-errors
